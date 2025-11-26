@@ -69,12 +69,12 @@ This project involves setting up an Ubuntu Server LTS virtual machine in Virtual
 README.md
 docs/
   01-installation.md
-  03-networking.md
-  04-security.md
-  05-users.md
-  06-services.md
-  07-mysql-wordpress.md
-  08-backup.md
+  02-networking.md
+  03-security.md
+  04-users.md
+  05-services.md
+  06-mysql-wordpress.md
+  07-backup.md
 screenshots/
 deep-in-system.sha1
 ```
@@ -134,4 +134,13 @@ NOTES: VT-x conflict, solution documented.
 DOCS: See detailed partitioning in [docs/01-installation.md](docs/01-installation.md)
 
 ---
+
+#### Network Configuration, Static Private IP Setting
+```
+DATE: 2025-11-26
+STEP: Configure Static Private IP
+GOAL: Set static IP and Ping Google
+NOTES: Netplan config, applied successfully.
+```
+DOCS: See network configuration in [docs/02-networking.md](docs/02-networking.md)
 
